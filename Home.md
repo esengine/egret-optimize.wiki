@@ -1,1 +1,2 @@
-Welcome to the egret-optimize wiki!
+
+egret-optimize 里包含游戏内常用的优化方案和一些优化类
